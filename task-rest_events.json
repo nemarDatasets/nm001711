@@ -1,0 +1,13 @@
+{
+  "onset": {"Description": "Time of marker in seconds from start of recording"},
+  "duration": {"Description": "Duration, set to one sample 0.001953 s at 512 Hz"},
+  "trial_type": {
+    "Description": "Eyes-open/closed block transitions. Raw .vmrk contained synonymous markers at identical samples (e.g. BegF1+BegRSf both mean eyes-closed-start). Converter mapped both to same trial_type; this version deduplicates by (onset,trial_type) keeping first occurrence.",
+    "Levels": {
+      "eyes-closed-start": "Block start eyes-closed (raw markers BegF1 or BegRSf, BegRSo etc. - synonym at same onset, deduped)",
+      "eyes-closed-end": "Block end eyes-closed (raw EndO1+EndRSo synonym same onset, deduped, coincides with eyes-open-start)",
+      "eyes-open-start": "Block start eyes-open (raw BegRSo or EndO1 synonym, deduped)",
+      "eyes-open-end": "Block end eyes-open (raw EndF0 or BegO1 synonym, deduped, coincides with eyes-closed-start)"
+    }
+  }
+}

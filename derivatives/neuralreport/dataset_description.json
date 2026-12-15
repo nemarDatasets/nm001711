@@ -1,0 +1,6 @@
+{
+  "Name": "neuralreport",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [{"Name": "neuralreport", "Version": "1.0"}]
+}
