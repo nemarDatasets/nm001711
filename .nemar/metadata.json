@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jabès, Adeline": {},
+    "Klencklen, Giuliana": {},
+    "Ruggeri, Paolo": {},
+    "Banta Lavenex, Pamela": {
+      "orcid": "0000-0001-8868-2912"
+    },
+    "Lavenex, Pierre": {
+      "orcid": "0000-0002-9278-1312"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3875159",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnagi.2021.704362",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001711",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001711",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.72 GB (34 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Resting-state EEG recorded with a 128-channel Biosemi ActiveTwo system from 33 healthy adults in two age groups (20-30 and 65-75 years). Each participant completed six one-minute blocks alternating between eyes-closed and eyes-open rest. The data are a BIDS conversion of a Zenodo release, downsampled offline to 512 Hz, and are suited to studying age-related differences in resting-state brain activity.",
+  "methods_description": "EEG was recorded with a 128-channel Biosemi ActiveTwo system (channels A1-D32) during six one-minute blocks alternating between eyes-closed and eyes-open rest. The depositors downsampled the data offline to 512 Hz with the Biosemi decimator tool. Eyes-closed and eyes-open block markers were extracted from the BrainVision .vmrk files as events.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "aging"
+    },
+    {
+      "term": "eyes closed"
+    },
+    {
+      "term": "eyes open"
+    },
+    {
+      "term": "healthy adults"
+    }
+  ],
+  "source_hash": "9d8835a4baacf614dd384d3cead38650da9a53db2614fdd2a4bba275588c3aa7"
+}
