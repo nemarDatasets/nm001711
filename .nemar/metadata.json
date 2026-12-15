@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans",
+  "description": "Resting-state EEG recordings from healthy young adults (20-30 years) and older adults (65-75 years), acquired with a 128-channel Biosemi ActiveTwo system at 512 Hz. Participants alternated between eyes-open and eyes-closed rest in 1-minute blocks. This BIDS derivative converts 33 participants from the original Zenodo deposit and supports studies of age-related differences in resting-state brain activity.",
+  "methods_description": "128-channel Biosemi ActiveTwo EEG (CMS/DRL reference) was recorded during resting state with alternating 1-minute eyes-open and eyes-closed blocks (6 blocks). Depositors downsampled the data offline to 512 Hz with the Biosemi decimator. Duplicate synonymous event markers were removed during BIDS conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Jabès, Adeline": {},
     "Klencklen, Giuliana": {},
@@ -12,6 +17,26 @@
       "orcid": "0000-0002-9278-1312"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "aging"
+    },
+    {
+      "term": "eyes open"
+    },
+    {
+      "term": "eyes closed"
+    },
+    {
+      "term": "healthy adults"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.3875159",
@@ -34,46 +59,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.72 GB (34 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "Resting-state EEG recorded with a 128-channel Biosemi ActiveTwo system from 33 healthy adults in two age groups (20-30 and 65-75 years). Each participant completed six one-minute blocks alternating between eyes-closed and eyes-open rest. The data are a BIDS conversion of a Zenodo release, downsampled offline to 512 Hz, and are suited to studying age-related differences in resting-state brain activity.",
-  "methods_description": "EEG was recorded with a 128-channel Biosemi ActiveTwo system (channels A1-D32) during six one-minute blocks alternating between eyes-closed and eyes-open rest. The depositors downsampled the data offline to 512 Hz with the Biosemi decimator tool. Eyes-closed and eyes-open block markers were extracted from the BrainVision .vmrk files as events.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "aging"
-    },
-    {
-      "term": "eyes closed"
-    },
-    {
-      "term": "eyes open"
-    },
-    {
-      "term": "healthy adults"
-    }
-  ],
-  "source_hash": "9d8835a4baacf614dd384d3cead38650da9a53db2614fdd2a4bba275588c3aa7"
+  "source_hash": "6ba5d25591aa49f0df95d0ce295b9f8abb01602735bafcdb3d9a21310391ec9d"
 }
