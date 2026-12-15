@@ -1,0 +1,13 @@
+onset	duration	trial_type
+10.673828	0.001953	eyes-closed-start
+71.451172	0.001953	eyes-closed-end
+71.451172	0.001953	eyes-open-start
+131.044922	0.001953	eyes-open-end
+131.044922	0.001953	eyes-closed-start
+191.240234	0.001953	eyes-open-start
+191.240234	0.001953	eyes-closed-end
+250.966797	0.001953	eyes-closed-start
+250.966797	0.001953	eyes-open-end
+311.480469	0.001953	eyes-open-start
+311.480469	0.001953	eyes-closed-end
+371.472656	0.001953	eyes-open-end

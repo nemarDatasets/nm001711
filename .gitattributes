@@ -1,0 +1,13 @@
+* text=auto
+*.eeg filter=annex.largefiles=anything
+*.fif filter=annex.largefiles=anything
+*.html annex.largefiles=nothing
+derivatives/neuralreport/report.html annex.largefiles=anything
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+README annex.largefiles=nothing
+README.md annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing

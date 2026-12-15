@@ -1,0 +1,6 @@
+.gitattributes
+code/
+sourcedata/
+derivatives/
+.nemar/
+.github/

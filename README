@@ -1,0 +1,59 @@
+# Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans
+
+## What this dataset is
+
+BIDS (derivative) EEG dataset: Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans.
+This deposit contains 33 participant(s); 33 EEG recording(s); task(s): rest.
+Source record: https://zenodo.org/records/3875159.
+
+Resting-state EEG (128-ch Biosemi ActiveTwo, 512 Hz) recorded from 33 healthy
+adults (20-30-year-old and 65-75-year-old age groups) during six one-minute blocks
+alternating eyes-closed and eyes-open. Data were downsampled offline to 512 Hz using
+the Biosemi decimator tool by the depositors. No other signal processing was applied.
+
+DatasetType: derivative (downsampled from original acquisition rate to 512 Hz).
+
+## Citation and contact
+
+Adeline Jabès, Giuliana Klencklen, Paolo Ruggeri, Pamela Banta Lavenex, Pierre Lavenex. "Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans". https://zenodo.org/records/3875159.
+This deposit is a BIDS conversion of that release.
+Associated publication: https://doi.org/10.3389/fnagi.2021.704362
+
+## Source
+Upstream record: Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans, https://doi.org/10.5281/zenodo.3875159 (CC-BY-4.0), retrieved 2026-12-09.
+Associated publication: https://doi.org/10.3389/fnagi.2021.704362
+Participant count: 33 subjects (from upstream file and folder names).
+
+## What was converted
+- Every EEG recording in BrainVision format found in the upstream record, one BIDS
+  recording per upstream file. Subject labels come from upstream file names.
+- BrainVision triplets (.vhdr, .vmrk, .eeg) are included with file renames for BIDS
+  compliance and cross-reference updates; the `; Data created from history path:`
+  comment was removed from headers.
+- Events extracted from .vmrk markers: BegF1/BegRSf (eyes-closed start),
+  EndF1/EndRSf (eyes-closed end), BegO1/BegRSo (eyes-open start),
+  EndO1/EndRSo (eyes-open end).
+
+## What was left out
+- Subject 411: .vmrk file absent from the Zenodo deposit; incomplete BrainVision
+  triplet quarantined and not converted.
+- Upstream archives and non-recording files are not part of this deposit.
+
+## Conversion
+
+Packaged as BIDS EEG (DatasetType: derivative). Recorded with Biosemi ActiveTwo,
+128 channels (A1-A32, B1-B32, C1-C32, D1-D32), 512 Hz (downsampled from original
+acquisition rate using Biosemi decimator, applied by depositors before this BIDS
+conversion). Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-09)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by
+  the source record).
+- Ethics: Human subjects research was approved by the Cantonal Ethics Committee (Vaud, Switzerland, Protocol No 384/15).
+
+## At a glance
+
+- 33 EEG recordings from 33 subject labels (task: rest)
+- 128 channels; 512.0 Hz; BrainVision format
+- 33 subjects; CC-BY-4.0; ethics: Cantonal Ethics Committee Vaud, Protocol 384/15

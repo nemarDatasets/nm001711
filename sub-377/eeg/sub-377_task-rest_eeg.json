@@ -1,0 +1,13 @@
+{
+  "TaskName": "rest",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "SamplingFrequency": 512.0,
+  "EEGChannelCount": 128,
+  "EEGReference": "CMS/DRL (BioSemi active-electrode reference)",
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "Instructions": "Resting-state: six one-minute blocks alternating eyes-closed and eyes-open. Markers BegF1/BegRSf = eyes-closed start, EndF1/EndRSf = eyes-closed end, BegO1/BegRSo = eyes-open start, EndO1/EndRSo = eyes-open end."
+}

@@ -1,0 +1,52 @@
+Brain Vision Data Exchange Marker File, Version 2.0
+; The channel numbers are related to the channels in the exported file.
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-409_task-rest_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>,
+; <Date (YYYYMMDDhhmmssuuuuuu)>, Visible
+; Fields are delimited by commas, some fields may be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S255,1,1,0
+Mk2=Response,R252,1,1,0
+Mk3=New Segment,,1,1,0,00000000000000000000
+Mk4=Comment,Start Epoch,1,1,0
+Mk5=Comment,CMS in range,1,1,0
+Mk6=Comment,ActiveTwo MK2,1,1,0
+Mk7=Comment,Speed Mode 4,1,1,0
+Mk8=Response,BegRSf,1576,1,0
+Mk9=Response,BegF1,1576,1,0
+Mk10=Response,BegO1,33494,1,0
+Mk11=Response,EndRSf,33494,1,0
+Mk12=Response,BegRSo,33494,1,0
+Mk13=Response,EndF1,33494,1,0
+Mk14=Response,BegF1,64337,1,0
+Mk15=Response,EndO1,64337,1,0
+Mk16=Response,BegRSf,64337,1,0
+Mk17=Response,EndRSo,64337,1,0
+Mk18=Response,EndF1,94806,1,0
+Mk19=Response,EndRSf,94806,1,0
+Mk20=Response,BegRSo,94806,1,0
+Mk21=Response,BegO1,94806,1,0
+Mk22=Response,BegF1,125521,1,0
+Mk23=Response,BegRSf,125521,1,0
+Mk24=Response,EndRSo,125521,1,0
+Mk25=Response,EndO1,125521,1,0
+Mk26=Response,EndF1,156477,1,0
+Mk27=Response,EndRSf,156477,1,0
+Mk28=Response,BegO1,156477,1,0
+Mk29=Response,BegRSo,156477,1,0
+Mk30=Response,EndO1,186961,1,0
+Mk31=Response,EndRSo,186961,1,0
+
+[Marker User Infos]
+; Each entry: Prop<Number>=Mk<Marker number>,<Type>,<Name>,<Value>,<Value2>,...,<ValueN>
+; Property number must be unique. Types can be int, single, string, bool, byte, double, uint
+; or arrays of those, indicated int-array etc
+; Array types have more than one value, number of values determines size of array.
+; Fields are delimited by commas, commas in strings are written \1
+; Properties are assigned to markers using their marker number.
