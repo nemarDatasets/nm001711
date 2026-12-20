@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "Coded participant identifier from the upstream Zenodo release."
+  },
+  "age_group": {
+    "Description": "Age group (n/a because per-participant age-group assignments are not published in the upstream Zenodo archive)."
+  }
+}

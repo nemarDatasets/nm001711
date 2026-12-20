@@ -4,14 +4,13 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Jab\u00e8s, Adeline",
+    "Jabès, Adeline",
     "Klencklen, Giuliana",
     "Ruggeri, Paolo",
     "Banta Lavenex, Pamela",
     "Lavenex, Pierre"
   ],
-  "Acknowledgements": "",
-  "HowToAcknowledge": "Adeline Jab\u00e8s, Giuliana Klencklen, Paolo Ruggeri, Pamela Banta Lavenex, Pierre Lavenex. \"Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans\". https://zenodo.org/records/3875159. This deposit is a BIDS conversion of that release.",
+  "HowToAcknowledge": "Adeline Jabès, Giuliana Klencklen, Paolo Ruggeri, Pamela Banta Lavenex, Pierre Lavenex. \"Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans\". https://zenodo.org/records/3875159. This deposit is a BIDS conversion of that release.",
   "ReferencesAndLinks": [
     "https://doi.org/10.3389/fnagi.2021.704362",
     "https://zenodo.org/records/3875159"
@@ -36,5 +35,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }

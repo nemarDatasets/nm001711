@@ -29,7 +29,7 @@ The BIDS events.json declares trial_type Levels with eyes-closed-start, eyes-clo
 
 ## Channels
 
-128 EEG channels (Biosemi ActiveTwo) + trigger, 512 Hz, units uV, sampling_frequency 512 Hz, reference CMS/DRL.
+128 EEG channels per recording (Biosemi ActiveTwo, 512 Hz, units µV, reference CMS/DRL; listed in each `*_channels.tsv`).
 
 ## Task
 
@@ -55,3 +55,14 @@ Please cite Zenodo DOI 10.5281/zenodo.3875159 and paper https://doi.org/10.3389/
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics: Human subjects research was approved by the Cantonal Ethics Committee (Vaud, Switzerland, Protocol No 384/15).
+
+## File layout
+
+- `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
+- `README.md`: dataset overview, participant reconciliation, event deduplication notes, channels, ethics, and file layout.
+- `CHANGES`: release version history.
+- `LICENSE`: official CC-BY-4.0 license text.
+- `participants.tsv` / `participants.json`: participant table (33 participants).
+- `task-rest_eeg.json` and `task-rest_events.json`: dataset-level EEG metadata and event level definitions.
+- `sub-*/eeg/`: 33 continuous 128-channel 512 Hz BrainVision resting-state EEG recordings with sidecars, channel tables, and deduplicated event tables.
+- `derivatives/neuralreport/`: automated NeuralReport quality-control summary.
