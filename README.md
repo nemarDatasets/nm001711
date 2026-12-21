@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001711-blue)](https://doi.org/10.82901/nemar.nm001711)
+
 # Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans
 
 ## What this dataset is
