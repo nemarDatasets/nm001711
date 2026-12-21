@@ -16,16 +16,16 @@ Source record: https://zenodo.org/records/3875159 (CC-BY-4.0), associated public
 
 ## Events handling and de-duplication
 
-Upstream .vmrk files carry synonymous markers at the same sample (e.g. BegRSf+BegF1 both mark eyes-closed-start, EndO1+EndRSo both mark eyes-closed-end, etc.). The initial converter mapped both synonymous raw markers to the same BIDS trial_type label (eyes-closed-start, eyes-open-start, etc.) without deduplicating, producing exact duplicate (onset,duration,trial_type) rows (228 extra rows across 19 of 33 subjects, e.g. sub-351 every onset 2-4x).
+Upstream .vmrk files carry synonymous French/abbreviation markers at the same sample (e.g., `BegF1` + `BegRSf` both mark eyes-closed start; `EndF1` + `EndRSf` mark eyes-closed end; `BegO1` + `BegRSo` mark eyes-open start; `EndO1` + `EndRSo` mark eyes-open end). The initial converter mapped both synonymous raw markers to the same BIDS `trial_type` label (`eyes-closed-start`, `eyes-closed-end`, `eyes-open-start`, `eyes-open-end`) without deduplicating, producing exact duplicate `(onset, duration, trial_type)` rows (228 extra rows across 19 of 33 subjects).
 
-Fix in this version (2026-12-15): events.tsv files are now deduplicated by (onset,trial_type) keeping the first occurrence. After fix: 33 events.tsv files contain unique (onset,trial_type) rows only; total events = 396 rows (12 per subject, 6 blocks x 2 transitions). Raw marker synonym mapping:
+Fix in this release: `*_events.tsv` files are deduplicated by `(onset, trial_type)` keeping the first occurrence (`396` rows total = `12` rows per subject across 6 alternating 1-minute blocks). Consistent raw marker mapping matching `task-rest_eeg.json` `Instructions` and `task-rest_events.json`:
 
-- BegF1 (or BegRSo) → eyes-closed-start / BegRSf (or BegF1 synonym) same onset maps to same label - deduped
-- BegF0, BegRSf, etc. similar
-- EndO1+EndRSo → eyes-closed-end / eyes-open-start same sample
-- Full mapping preserved in task-rest_eeg.json Instructions and events.json.
+- `BegF1` / `BegRSf` → `eyes-closed-start`
+- `EndF1` / `EndRSf` → `eyes-closed-end`
+- `BegO1` / `BegRSo` → `eyes-open-start`
+- `EndO1` / `EndRSo` → `eyes-open-end`
 
-The BIDS events.json declares trial_type Levels with eyes-closed-start, eyes-closed-end, eyes-open-start, eyes-open-end definitions and the de-duplication method (keep first of synonymous markers at identical onset).
+Note that block transitions occur at the same sample (for example, `EndF1` + `EndRSf` ending an eyes-closed block and `BegO1` + `BegRSo` starting an eyes-open block share an onset, and `EndO1` + `EndRSo` ending an eyes-open block coincides with `BegF1` + `BegRSf` starting an eyes-closed block). The full definition is declared in `task-rest_events.json` and `task-rest_eeg.json`.
 
 ## Channels
 

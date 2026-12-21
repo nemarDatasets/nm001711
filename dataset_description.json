@@ -24,7 +24,7 @@
       "Description": "Offline downsampling to 512 Hz applied by the data depositors using the Biosemi decimator tool before BIDS conversion."
     },
     {
-      "Name": "nemar-digestion-framework",
+      "Name": "BIDS EEG converter",
       "Description": "BIDS conversion for this NEMAR deposit."
     }
   ],
@@ -35,5 +35,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
