@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans",
-  "description": "Resting-state EEG recorded with a 128-channel Biosemi ActiveTwo system at 512 Hz from healthy young (20-30 years) and older (65-75 years) adults. Participants alternated between eyes-open and eyes-closed one-minute blocks. This BIDS conversion contains 33 participants from the original Zenodo deposit, with de-duplicated event markers.",
-  "methods_description": "Continuous 128-channel Biosemi ActiveTwo EEG (CMS/DRL reference) was recorded during resting state with alternating eyes-closed and eyes-open 1-minute blocks (6 blocks). Depositors downsampled the data offline to 512 Hz using the Biosemi decimator. The recordings were converted to BIDS from BrainVision files.",
+  "description": "Resting-state EEG recordings from healthy young (20-30 years) and older (65-75 years) adults, collected with a 128-channel Biosemi ActiveTwo system and downsampled to 512 Hz. Each participant completed alternating 1-minute eyes-open and eyes-closed blocks (six in total). This BIDS conversion includes 33 participants from the original Zenodo deposit, with deduplicated event markers.",
+  "methods_description": "Continuous resting-state EEG was recorded with a 128-channel Biosemi ActiveTwo system (CMS/DRL reference) and downsampled offline to 512 Hz with the Biosemi decimator. The task alternated six 1-minute blocks of eyes-open and eyes-closed rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c8df2161013c2a9efa55643126e8dbf0556a8174ecb57f8cb1afc5861b2d6764"
+  "source_hash": "6204cf908e6f2d9472017e8ddb8261766c0980fe8200854db4ba7ad5c6248ff8"
 }
