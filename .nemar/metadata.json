@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state EEG recordings in 20-30-year-old and 65-75-year-old healthy humans",
-  "description": "Resting-state EEG recordings from 33 healthy participants, drawn from groups of young (20-30 years) and older (65-75 years) adults. Data were acquired with a 128-channel Biosemi ActiveTwo system, downsampled to 512 Hz, during alternating eyes-open and eyes-closed 1-minute blocks. This is a BIDS conversion of a Zenodo deposit, with deduplicated event markers.",
-  "methods_description": "Resting-state EEG was recorded with a 128-channel Biosemi ActiveTwo system and downsampled offline to 512 Hz with the Biosemi decimator. Participants alternated between eyes-closed and eyes-open rest across six 1-minute blocks. Event markers from the original BrainVision files were mapped to BIDS events and deduplicated.",
+  "description": "Resting-state EEG recordings from healthy young (20-30 years) and older (65-75 years) adults, acquired with a 128-channel Biosemi ActiveTwo system and downsampled to 512 Hz. Participants alternated between eyes-open and eyes-closed in six 1-minute blocks. This BIDS conversion contains 33 participants (about 4.2 hours of data) with deduplicated event markers, and supports studies of age-related differences in resting-state brain activity.",
+  "methods_description": "Continuous resting-state EEG was recorded with a 128-channel Biosemi ActiveTwo system (CMS/DRL reference) and downsampled offline to 512 Hz with the Biosemi decimator. Participants rested with eyes closed or open as instructed, in 6 alternating 1-minute blocks. Recordings were converted from BrainVision format to BIDS, and synonymous event markers were deduplicated.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bdb289f34d8a6c429d5a588158003594e2b052e9e64f864b06b68107c07feefe"
+  "source_hash": "d9f3327fb4f91fe102a3075ee22d03c7925ee1d1695a8cafd5d385b6cdedd111"
 }
