@@ -66,3 +66,4 @@ Please cite Zenodo DOI 10.5281/zenodo.3875159 and paper https://doi.org/10.3389/
 - `task-rest_eeg.json` and `task-rest_events.json`: dataset-level EEG metadata and event level definitions.
 - `sub-*/eeg/`: 33 continuous 128-channel 512 Hz BrainVision resting-state EEG recordings with sidecars, channel tables, and deduplicated event tables.
 - `derivatives/neuralreport/`: automated NeuralReport quality-control summary.
+- `.github/workflows/` and `.nemar/metadata.json`: repository validation workflows and NEMAR catalog metadata.

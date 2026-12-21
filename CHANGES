@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Listed .github/workflows/ and .nemar/metadata.json in README.md File layout and bumped Version to 1.0.3.
+
 1.0.2	2026-12-20
   - Reconciled synonymous .vmrk marker descriptions across README.md and task-rest_events.json with task-rest_eeg.json Instructions and the .vmrk headers (BegF1/BegRSf=eyes-closed-start, EndF1/EndRSf=eyes-closed-end, BegO1/BegRSo=eyes-open-start, EndO1/EndRSo=eyes-open-end), updated GeneratedBy[1].Name, cleaned CHANGES wording, and bumped Version to 1.0.2.
 
